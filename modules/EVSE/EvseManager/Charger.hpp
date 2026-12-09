@@ -320,6 +320,8 @@ private:
     bool pwm_signal_off() const;
     void note_pwm_switched_off();
     bool must_wait_in_x1_before_pwm();
+    bool stop_ends_session() const;
+    bool stop_is_evse_pause();
     void update_pwm_now_if_changed(float duty_cycle);
     void update_pwm_now_if_changed_ampere(float duty_cycle);
     void update_pwm_max_every_5seconds_ampere(float duty_cycle);
