@@ -326,6 +326,8 @@ private:
     bool slac_matching_in_progress() const;
     // The EV toggles B-C-B to validate the matching (CM_VALIDATE); such a state C is no charge request.
     bool state_c_may_be_validation_toggle() const;
+    bool stop_ends_session() const;
+    bool stop_is_evse_pause();
     void update_pwm_now_if_changed(float duty_cycle);
     void update_pwm_now_if_changed_ampere(float duty_cycle);
     void update_pwm_max_every_5seconds_ampere(float duty_cycle);
